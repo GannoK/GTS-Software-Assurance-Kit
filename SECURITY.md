@@ -2,35 +2,45 @@
 
 ## Supported versions
 
-Security corrections are applied to the current maintained release and the default branch. Older snapshots may not receive backports unless explicitly stated.
+Security corrections are applied to the current maintained release (`v1.2.0`) and the `main` branch. Older snapshots (`v1.1` and earlier) may not receive backports unless explicitly stated.
 
 ## Scope
 
-This repository is primarily guidance, templates, prompts, examples, and reference material. Security issues can still matter: unsafe command examples, insecure defaults, misleading security claims, dependency guidance that creates avoidable risk, prompt-injection weaknesses in recommended workflows, integrity-check bypasses, or instructions that could cause destructive behavior are all valid security concerns.
+This repository contains secure-software engineering guidance, templates, prompts, examples, schemas, and Python verification tooling. Valid security concerns include unsafe command examples, insecure defaults, misleading security claims, dependency or supply-chain guidance that introduces avoidable risk, prompt-injection weaknesses in recommended workflows, integrity-check bypasses, schema-validation gaps, or CI/workflow vulnerabilities.
 
-## Reporting a security issue
+## Private vulnerability reporting and disclosure
 
-If a report contains sensitive exploit details, credentials, private data, or a technique that would be unsafe to publish immediately, **do not include those details in a public issue**.
+If a report contains sensitive exploit details, credentials, private data, or a technique unsafe to publish immediately, **do not include those details in a public issue**.
 
-Use GitHub's private vulnerability reporting or Security Advisory mechanism when it is available for this repository. If no private channel is available, open a minimal public issue stating that you have a security concern and need a private reporting channel, without including sensitive details.
+Report privately via GitHub Security Advisories:
 
-For non-sensitive documentation or security-guidance defects, a normal GitHub issue is appropriate.
+- **Private Security Advisory:** [Report a vulnerability on GitHub](https://github.com/GannoK/GTS-Software-Assurance-Kit/security/advisories/new)
+- **Published Advisories:** [GitHub Security Advisories](https://github.com/GannoK/GTS-Software-Assurance-Kit/security/advisories)
+
+For non-sensitive documentation or security-guidance defects, open a standard issue at [GitHub Issues](https://github.com/GannoK/GTS-Software-Assurance-Kit/issues).
+
+## Response and disclosure timelines
+
+Best-effort target timelines for private vulnerability reports (solo-maintainer project; explicit workflow states track actual progress):
+
+- **Acknowledgment:** within **72 hours** of report receipt.
+- **Initial triage and severity assessment:** within **7 calendar days**.
+- **Remediation and coordinated disclosure:** target **30 calendar days** for high/critical defects and **90 calendar days** for medium/low defects, coordinated with the reporter before public disclosure.
 
 ## What to include
 
-Please provide enough information to reproduce or evaluate the concern:
+Please provide enough detail to reproduce or evaluate the concern:
 
-- affected file and section;
+- affected file, workflow, or section;
 - the unsafe or incorrect behavior;
-- realistic impact;
-- assumptions required for exploitation or harm;
-- a safer alternative, if known;
+- realistic impact and assumptions required for exploitation or harm;
+- a safer alternative or patch, if known;
 - references or evidence supporting the report.
 
 ## Handling states
 
-Reports may be tracked as `RECEIVED`, `TRIAGED`, `CONFIRMED`, `REMEDIATION_IN_PROGRESS`, `RESOLVED`, or `NOT_APPLICABLE`. These states are workflow labels, not a guaranteed response-time SLA.
+Reports are tracked as `RECEIVED`, `TRIAGED`, `CONFIRMED`, `REMEDIATION_IN_PROGRESS`, `RESOLVED`, or `NOT_APPLICABLE`.
 
 ## Response philosophy
 
-Security claims should be evidence-based. A proposed fix is not considered complete merely because it sounds safer; the relevant behavior should be verified and regressions considered.
+Security claims must be evidence-based. A proposed fix is not complete merely because it sounds safer; the behavior must be verified and covered by regression tests where practical. See [security/SECURITY_BOUNDARIES.md](security/SECURITY_BOUNDARIES.md) for the blast-radius matrix and consumer SLSA attestation verification instructions.

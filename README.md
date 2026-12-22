@@ -1,8 +1,8 @@
-# Secure Software Starter Kit
+# GTS Software Assurance Kit
 
 A beginner-friendly framework for designing, building, testing, reviewing, and documenting secure software with AI assistance and modern engineering practices.
 
-**Current release:** Secure Software Starter Kit v1.1
+**Current release:** GTS Software Assurance Kit v1.2.0
 **Start here:** [`OPEN_THIS_FIRST.md`](OPEN_THIS_FIRST.md)
 
 This repository is intended for people who want the leverage of AI-assisted software development without treating an LLM as an unquestionable authority. No programming experience is required to begin.
@@ -121,15 +121,18 @@ This project does **not** guarantee that software produced with it is secure, sa
 
 ## License and attribution
 
-Except where otherwise noted, original content in this repository is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+This repository uses dual open licensing governed by [`REUSE.toml`](REUSE.toml), [`LICENSE`](LICENSE), and [`NOTICE`](NOTICE):
 
-You may copy, redistribute, adapt, and use the material commercially, provided you give appropriate credit, link to the license, and indicate if you made changes.
+- **Apache-2.0** for executable Python tools, test suites, JSON Schemas, JSON templates, CI workflows, and repository config/metadata.
+- **CC BY 4.0** for prose guides, handbooks, prompts, checklists, and examples.
+
+You may copy, redistribute, adapt, and use the material commercially under those terms, and you retain 100% ownership of the software and records you build with this kit.
 
 Preferred attribution:
 
-> Secure Software Starter Kit by Kyle Gannon (GannoK), licensed under CC BY 4.0.
+> GTS Software Assurance Kit by Kyle Gannon (GannoK), licensed under Apache-2.0 (code/schemas) and CC BY 4.0 (documentation).
 
-See [`LICENSE`](LICENSE) and [`ATTRIBUTION.md`](ATTRIBUTION.md).
+See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), [`ATTRIBUTION.md`](ATTRIBUTION.md), and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ## Contributing and security
 

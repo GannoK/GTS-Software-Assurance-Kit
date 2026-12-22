@@ -16,7 +16,7 @@ TIMEOUT = 12
 def iter_urls() -> dict[str, set[str]]:
     urls: dict[str, set[str]] = {}
     for md in ROOT.rglob("*.md"):
-        if ".git" in md.parts:
+        if ".git" in md.parts or "dist" in md.parts:
             continue
         text = md.read_text(encoding="utf-8", errors="replace")
         for url in LINK.findall(text):
@@ -40,12 +40,12 @@ def check(url: str) -> tuple[str, str]:
                     final = response.geturl()
                     status = "REDIRECTED" if final != url else "LIVE"
                     return status, final
-            except Exception as nested:
+            except (urllib.error.URLError, TimeoutError, OSError, ValueError) as nested:
                 return "REVIEW_REQUIRED", f"{type(nested).__name__}: {nested}"
         if exc.code in {404, 410}:
             return "DEAD", f"HTTP {exc.code}"
         return "REVIEW_REQUIRED", f"HTTP {exc.code}"
-    except Exception as exc:
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
         return "REVIEW_REQUIRED", f"{type(exc).__name__}: {exc}"
 
 

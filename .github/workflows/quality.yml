@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [main]
 
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 permissions:
   contents: read
 
@@ -18,11 +22,118 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-locked validation dependencies
+        run: python -m pip install --require-hashes --no-deps -r requirements-dev.txt
+
       - name: Verify repository structure and integrity
-        run: python tools/verify_repository.py
+        run: python -B tools/verify_repository.py
+
+      - name: Run assurance policy audit
+        run: python -B tools/assurance_audit.py
 
       - name: Run OpenSSF readiness audit
-        run: python tools/openssf_readiness.py
+        run: python -B tools/openssf_readiness.py
 
-      - name: Run assurance regression tests
-        run: python -m unittest discover -s tests -v
+      - name: Run assurance and hardening regression tests
+        run: python -B -m unittest discover -s tests -v
+
+  verify-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout (LF enforced via .gitattributes)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-locked validation dependencies
+        run: python -m pip install --require-hashes --no-deps -r requirements-dev.txt
+
+      - name: Verify repository structure and integrity (Windows seam)
+        run: python -B tools/verify_repository.py
+
+      - name: Run assurance policy audit (Windows seam)
+        run: python -B tools/assurance_audit.py
+
+      - name: Run OpenSSF readiness audit (Windows seam)
+        run: python -B tools/openssf_readiness.py
+
+      - name: Run regression tests (Windows seam)
+        run: python -B -m unittest discover -s tests -v
+
+  lint-and-typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-locked validation and lint dependencies
+        run: |
+          python -m pip install --require-hashes --no-deps -r requirements-dev.txt
+          python -m pip install --require-hashes --no-deps -r requirements-lint.txt
+
+      - name: Run ruff lint (cache isolated to RUNNER_TEMP)
+        run: ruff check --cache-dir "${RUNNER_TEMP}/ruff-cache" tools tests
+
+      - name: Run ruff format check (cache isolated to RUNNER_TEMP)
+        run: ruff format --check --cache-dir "${RUNNER_TEMP}/ruff-cache" tools tests
+
+      - name: Run mypy type check (cache isolated to RUNNER_TEMP)
+        run: mypy --cache-dir "${RUNNER_TEMP}/mypy-cache" tools tests
+
+      - name: Re-verify manifest bijection after static analysis
+        run: python -B tools/verify_repository.py
+
+  workflow-security:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-locked workflow security scanners
+        run: |
+          python -m pip install --require-hashes --no-deps -r requirements-dev.txt
+          python -m pip install --require-hashes --no-deps -r requirements-lint.txt
+
+      - name: Audit GitHub Actions workflows with zizmor (offline plain non-zero exit mode)
+        run: zizmor --offline --strict-collection .
+
+      - name: Lint GitHub Actions workflows with actionlint
+        run: actionlint
+
+      - name: Verify workflow pinning and permission policy
+        run: python -B tools/assurance_audit.py
+
+  reuse-compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify REUSE 3.3 SPDX compliance
+        uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6.0.0

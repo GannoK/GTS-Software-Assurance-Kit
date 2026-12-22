@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/assurance.schema.json",
   "format_version": "1.0",
-  "project": "Secure-Software-Starter-Kit",
-  "project_type": "secure-software-starter-kit",
+  "project": "GTS Software Assurance Kit",
+  "project_type": "gts-software-assurance-kit",
   "assurance_profile": "secure-software-baseline",
   "result_states": [
     "PASS",
