@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://guildtechnologysolutions.com/schemas/secure-software-control-evidence.schema.json",
+  "title": "Secure Software Starter Kit Security Control Evidence Record",
+  "type": "object",
+  "required": [
+    "control_id",
+    "requirement",
+    "status",
+    "allowed_statuses",
+    "owner",
+    "evidence",
+    "verification_command",
+    "last_verified_at",
+    "exception_id",
+    "notes"
+  ],
+  "properties": {
+    "control_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requirement": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "FAIL",
+        "MANUAL",
+        "N/A",
+        "UNKNOWN",
+        "WAIVED"
+      ]
+    },
+    "allowed_statuses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "PASS",
+          "FAIL",
+          "MANUAL",
+          "N/A",
+          "UNKNOWN",
+          "WAIVED"
+        ]
+      },
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true
+    },
+    "owner": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verification_command": {
+      "type": "string"
+    },
+    "last_verified_at": {
+      "type": "string"
+    },
+    "exception_id": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,27 +1,32 @@
 version = 1
-SPDX-PackageName = "Secure Software Starter Kit"
-SPDX-PackageSupplier = "Kyle Gannon <https://github.com/GannoK>"
-SPDX-PackageDownloadLocation = "https://github.com/GannoK/Secure-Software-Starter-Kit"
+SPDX-PackageName = "GTS Software Assurance Kit"
+SPDX-PackageSupplier = "Kyle Gannon"
+SPDX-PackageDownloadLocation = "https://github.com/GannoK/GTS-Software-Assurance-Kit"
 
-# Default prose, checklists, templates, and handbooks remain CC-BY-4.0
 [[annotations]]
 path = "**"
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Kyle Gannon (Guild Technology Solutions)"
 SPDX-License-Identifier = "CC-BY-4.0"
 
-# Executable Python validators, JSON schemas/templates, and CI workflows use Apache-2.0
 [[annotations]]
 path = [
+  ".gitattributes",
   ".github/**",
   ".gitignore",
   "ASSURANCE.json",
-  "PACK_METADATA.json",
-  "MANIFEST_SHA256.txt",
-  "REUSE.toml",
   "CITATION.cff",
+  "LICENSE",
+  "MANIFEST_SHA256.txt",
+  "NOTICE",
+  "PACK_METADATA.json",
+  "REUSE.toml",
   "VERSION.txt",
+  "pyproject.toml",
+  "requirements-dev.txt",
+  "requirements-lint.txt",
   "schemas/**",
+  "security/security_profile.yaml",
   "06_TEMPLATES/*.json",
   "tests/**",
   "tools/**",

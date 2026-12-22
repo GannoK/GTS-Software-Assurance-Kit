@@ -1,7 +1,7 @@
 {
-  "name": "Secure AI Software Starter Pack",
-  "version": "1.1",
-  "date": "2026-09-06",
+  "name": "GTS Software Assurance Kit",
+  "version": "1.2.0",
+  "date": "2026-12-22",
   "status": "public-release",
   "audience": "beginners and nontechnical software builders using AI assistants",
   "profiles": [
@@ -19,8 +19,8 @@
     "AI/RAG security",
     "continuity and handoff"
   ],
-  "repository": "https://github.com/GannoK/Secure-Software-Starter-Kit",
-  "repository_project_name": "Secure Software Starter Kit",
+  "repository": "https://github.com/GannoK/GTS-Software-Assurance-Kit",
+  "repository_project_name": "GTS Software Assurance Kit",
   "license": "Apache-2.0 AND CC-BY-4.0",
   "creator": "Kyle Gannon (GannoK)"
 }

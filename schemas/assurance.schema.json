@@ -15,10 +15,12 @@
   ],
   "properties": {
     "$schema": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "format_version": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "project": {
       "type": "string",
@@ -35,27 +37,88 @@
     "result_states": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "enum": [
+          "PASS",
+          "FAIL",
+          "MANUAL",
+          "N/A",
+          "UNKNOWN",
+          "WAIVED"
+        ]
       },
+      "minItems": 6,
+      "maxItems": 6,
       "uniqueItems": true
     },
     "required_checks": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       },
+      "minItems": 1,
       "uniqueItems": true
+    },
+    "standards_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "mapped",
+              "automated",
+              "profiled"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
     },
     "manual_controls": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       },
+      "minItems": 1,
       "uniqueItems": true
     },
     "release_requirements": {
-      "type": "object"
+      "type": "object",
+      "required": [
+        "automated_failures_allowed",
+        "unknown_requires_review",
+        "waivers_require_expiration",
+        "provenance_required_for_tagged_release"
+      ],
+      "properties": {
+        "automated_failures_allowed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unknown_requires_review": {
+          "type": "boolean"
+        },
+        "waivers_require_expiration": {
+          "type": "boolean"
+        },
+        "provenance_required_for_tagged_release": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
     }
   },
-  "additionalProperties": true
+  "additionalProperties": false
 }

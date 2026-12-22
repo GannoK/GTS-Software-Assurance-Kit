@@ -1,4 +1,4 @@
-# OPEN THIS FIRST - Secure AI Software Starter Pack v1.1
+# OPEN THIS FIRST - GTS Software Assurance Kit v1.2.0
 
 **No programming experience is required to begin.**
 
@@ -45,4 +45,4 @@ For consequential work, require:
 
 ## Public distribution
 
-This package is released as part of the **Secure Software Starter Kit** repository under **CC BY 4.0** for original authored content. See `LICENSE`, `ATTRIBUTION.md`, and `PUBLIC_RELEASE_READINESS.md`.
+This package is released as part of the **GTS Software Assurance Kit** repository under dual open licensing (**Apache-2.0** for code, schemas, workflows, and JSON templates; **CC BY 4.0** for documentation, guides, prompts, and handbooks; see `REUSE.toml`, `LICENSE`, `NOTICE`, `ATTRIBUTION.md`, and `PUBLIC_RELEASE_READINESS.md`).
