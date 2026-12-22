@@ -119,8 +119,8 @@ def main() -> int:
     except (OSError, UnicodeError, json.JSONDecodeError) as exc:
         fail(f"PACK_METADATA.json is invalid: {exc}")
 
-    if meta.get("license") != "Apache-2.0 AND CC-BY-4.0":
-        fail("PACK_METADATA.json license must be Apache-2.0 AND CC-BY-4.0")
+    if meta.get("license") != "Apache-2.0":
+        fail("PACK_METADATA.json license must be Apache-2.0")
     if meta.get("status") != "public-release":
         fail("PACK_METADATA.json status must be public-release")
 

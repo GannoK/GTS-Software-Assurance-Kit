@@ -93,7 +93,7 @@ ip_governance:
   ownership_transfer_permitted: false
   primary_tier: TIER_1B_SOURCE_AVAILABLE
   primary_license_spdx: Apache-2.0 AND Apache-2.0
-  documentation_license_spdx: CC-BY-4.0
+  documentation_license_spdx: Apache-2.0
   inbound_contribution_policy: gts_cla_required
   reuse_toml_present: true
   notice_present: true

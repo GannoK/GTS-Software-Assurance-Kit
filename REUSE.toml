@@ -7,30 +7,4 @@ SPDX-PackageDownloadLocation = "https://github.com/GannoK/GTS-Software-Assurance
 path = "**"
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Kyle Gannon (Guild Technology Solutions)"
-SPDX-License-Identifier = "CC-BY-4.0"
-
-[[annotations]]
-path = [
-  ".gitattributes",
-  ".github/**",
-  ".gitignore",
-  "ASSURANCE.json",
-  "CITATION.cff",
-  "LICENSE",
-  "MANIFEST_SHA256.txt",
-  "NOTICE",
-  "PACK_METADATA.json",
-  "REUSE.toml",
-  "VERSION.txt",
-  "pyproject.toml",
-  "requirements-dev.txt",
-  "requirements-lint.txt",
-  "schemas/**",
-  "security/security_profile.yaml",
-  "06_TEMPLATES/*.json",
-  "tests/**",
-  "tools/**",
-]
-precedence = "override"
-SPDX-FileCopyrightText = "2026 Kyle Gannon (Guild Technology Solutions)"
 SPDX-License-Identifier = "Apache-2.0"

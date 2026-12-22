@@ -124,13 +124,13 @@ This project does **not** guarantee that software produced with it is secure, sa
 This repository uses dual open licensing governed by [`REUSE.toml`](REUSE.toml), [`LICENSE`](LICENSE), and [`NOTICE`](NOTICE):
 
 - **Apache-2.0** for executable Python tools, test suites, JSON Schemas, JSON templates, CI workflows, and repository config/metadata.
-- **CC BY 4.0** for prose guides, handbooks, prompts, checklists, and examples.
+- **Apache-2.0** for prose guides, handbooks, prompts, checklists, and examples.
 
 You may copy, redistribute, adapt, and use the material commercially under those terms, and you retain 100% ownership of the software and records you build with this kit.
 
 Preferred attribution:
 
-> GTS Software Assurance Kit by Kyle Gannon (GannoK), licensed under Apache-2.0 (code/schemas) and CC BY 4.0 (documentation).
+> GTS Software Assurance Kit by Kyle Gannon (GannoK), licensed under Apache-2.0 (code/schemas) and Apache-2.0 (documentation).
 
 See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), [`ATTRIBUTION.md`](ATTRIBUTION.md), and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 

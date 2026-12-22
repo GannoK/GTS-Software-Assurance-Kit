@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.1 - 2026-12-22
+
+- Switched the entire repository to a uniform **Apache-2.0** open-source license (`LICENSE`, `REUSE.toml`, `NOTICE`, `PACK_METADATA.json`, `CITATION.cff`, and documentation; removed `LICENSES/CC-BY-4.0.txt`).
+
 ## v1.2.0 - 2026-12-22
 
 - Reconciled dual open licensing (`Apache-2.0` for executable code, schemas, workflows, and JSON templates; `CC-BY-4.0` for documentation, guides, prompts, and handbooks) across `LICENSE`, `NOTICE`, `REUSE.toml`, `LICENSE_DECISION.md`, `ATTRIBUTION.md`, `CONTRIBUTING.md`, `CITATION.cff`, `THIRD_PARTY_NOTICES.md`, `PUBLIC_RELEASE_READINESS.md`, `OPEN_THIS_FIRST.md`, and `README.md`.

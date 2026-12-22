@@ -4,13 +4,13 @@ The GTS Software Assurance Kit is designed to be reused.
 
 When redistributing or adapting original material from this repository, please use an attribution reasonably similar to:
 
-> **GTS Software Assurance Kit** by **Kyle Gannon (GannoK)**, dual-licensed under **Apache-2.0** (code, schemas, workflows, and JSON templates) and **CC BY 4.0** (documentation, guides, prompts, and handbooks). Changes were made, if applicable.
+> **GTS Software Assurance Kit** by **Kyle Gannon (GannoK)**, dual-licensed under **Apache-2.0** (code, schemas, workflows, and JSON templates) and **Apache-2.0** (documentation, guides, prompts, and handbooks). Changes were made, if applicable.
 
 Include links when practical:
 
 - Repository: `https://github.com/GannoK/GTS-Software-Assurance-Kit`
 - Code/Schemas License: `https://www.apache.org/licenses/LICENSE-2.0`
-- Documentation License: `https://creativecommons.org/licenses/by/4.0/`
+- Documentation License: `https://www.apache.org/licenses/LICENSE-2.0`
 
 ## What attribution does not mean
 
