@@ -45,4 +45,4 @@ For consequential work, require:
 
 ## Public distribution
 
-This package is released as part of the **GTS Software Assurance Kit** repository under dual open licensing (**Apache-2.0** for code, schemas, workflows, and JSON templates; **CC BY 4.0** for documentation, guides, prompts, and handbooks; see `REUSE.toml`, `LICENSE`, `NOTICE`, `ATTRIBUTION.md`, and `PUBLIC_RELEASE_READINESS.md`).
+This package is released as part of the **GTS Software Assurance Kit** repository under dual open licensing (**Apache-2.0** for code, schemas, workflows, and JSON templates; **Apache-2.0** for documentation, guides, prompts, and handbooks; see `REUSE.toml`, `LICENSE`, `NOTICE`, `ATTRIBUTION.md`, and `PUBLIC_RELEASE_READINESS.md`).

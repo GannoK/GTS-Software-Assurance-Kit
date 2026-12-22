@@ -26,7 +26,7 @@ AI assistance is allowed. The contributor remains responsible for reviewing, tes
 
 ## Contribution license
 
-By submitting a contribution to this repository, you agree that your contribution may be distributed under the repository's dual open license (`Apache-2.0` for executable code, schemas, workflows, and JSON templates; `CC-BY-4.0` for prose documentation, guides, prompts, and checklists) as mapped in [REUSE.toml](REUSE.toml) and [LICENSE](LICENSE), unless a file explicitly states different terms.
+By submitting a contribution to this repository, you agree that your contribution may be distributed under the repository's dual open license (`Apache-2.0` for executable code, schemas, workflows, and JSON templates; `Apache-2.0` for prose documentation, guides, prompts, and checklists) as mapped in [REUSE.toml](REUSE.toml) and [LICENSE](LICENSE), unless a file explicitly states different terms.
 
 ## Pull requests
 
