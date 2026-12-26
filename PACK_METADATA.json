@@ -1,9 +1,9 @@
 {
   "name": "GTS Software Assurance Kit",
-  "version": "1.2.1",
-  "date": "2026-12-22",
+  "version": "1.3.0",
+  "date": "2026-12-26",
   "status": "public-release",
-  "audience": "beginners and nontechnical software builders using AI assistants",
+  "audience": "software engineers, security and assurance practitioners, and AI-assisted builders, including beginners learning the process",
   "profiles": [
     "STARTER",
     "PRODUCTION",

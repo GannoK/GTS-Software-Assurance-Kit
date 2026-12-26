@@ -58,4 +58,4 @@ Instead:
 
 Then verify it before adding borrowing requests.
 
-This is the mindset the starter pack is designed to teach.
+This is the mindset the GTS Software Assurance Kit is designed to teach.

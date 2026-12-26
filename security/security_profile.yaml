@@ -28,14 +28,14 @@ rules:
     title: Local Policy Engine as Authoritative Enforcer
     profile: A_CORE_CONTAINMENT
     status: ENFORCED
-    mechanism: tools/verify_repository.py, tools/airst_validate.py, tools/assurance_audit.py, and tools/security_evidence_bridge.py
+    mechanism: tools/verify_repository.py, tools/openssf_readiness.py, tools/assurance_audit.py, and tools/check_external_references.py
       fail closed (exit 1) on manifest drift, unpinned workflows, evidence-root traversal, raw-score laundering,
       rigor downgrades, or AI self-approval.
   SEC-BOUND-0003:
     title: Isolated Cryptographic Trust Contexts
     profile: D_MULTITENANT_FLEET
     status: NOT_APPLICABLE
-    rationale: GTS-AIRST is a standalone public research template and offline validation toolkit with
+    rationale: The GTS Software Assurance Kit is a standalone public research template and offline validation toolkit with
       zero multi-tenant customer fleet TLS or KMS trust contexts.
   SEC-BOUND-0004:
     title: Short-Lived Ephemeral Capability Envelopes
@@ -57,8 +57,9 @@ rules:
     title: Ring-Based Deployment & Rollout Isolation
     profile: C_STAGED_OPERATIONS
     status: NOT_APPLICABLE
-    rationale: GTS-AIRST publishes immutable versioned Git tags and static archives with no automated
-      fleet push daemon; downstream adoption is explicitly pinned via DERIVATIVE_CONTRACT.md.
+    rationale: The GTS Software Assurance Kit publishes immutable versioned Git tags and static archives with no automated
+      fleet push daemon; downstream adoption is explicitly pinned by `LICENSE_DECISION.md` and the
+      per-release notes.
   SEC-BOUND-0007:
     title: Multi-Party Authorization & High-Risk Ceremony
     profile: C_STAGED_OPERATIONS
@@ -72,7 +73,7 @@ rules:
     title: Strict Hub-and-Spoke Isolation
     profile: D_MULTITENANT_FLEET
     status: NOT_APPLICABLE
-    rationale: GTS-AIRST has no multi-tenant relay hub or network broker; all core validation runs locally
+    rationale: The GTS Software Assurance Kit has no multi-tenant relay hub or network broker; all core validation runs locally
       and offline.
   SEC-BOUND-0009:
     title: Independent Emergency Cut-Off Switches
@@ -86,13 +87,13 @@ rules:
     profile: A_CORE_CONTAINMENT
     status: ENFORCED
     mechanism: Documented in security/SECURITY_BOUNDARIES.md under section 4 Blast Radius Matrix covering
-      repository validators, CI/CD pipelines, security evidence bridge, release provenance builder, and
+      repository validators, CI/CD pipelines, assurance audit, release provenance builder, and
       prompt/document surfaces.
 ip_governance:
   copyright_owner: Guild Technology Solutions
   ownership_transfer_permitted: false
   primary_tier: TIER_1B_SOURCE_AVAILABLE
-  primary_license_spdx: Apache-2.0 AND Apache-2.0
+  primary_license_spdx: Apache-2.0
   documentation_license_spdx: Apache-2.0
   inbound_contribution_policy: gts_cla_required
   reuse_toml_present: true
@@ -114,7 +115,7 @@ compliance_mappings:
   - standard: FSFE-REUSE-3.3
     verifier: reuse lint and fsfe/reuse-action in .github/workflows/quality.yml
   - standard: JSON-Schema-2020-12
-    verifier: tools/airst_validate.py and tools/schema_validation.py
+    verifier: tools/assurance_audit.py and tests/test_ci_security_hardening.py
   - standard: SLSA-v1.2-Sigstore
     verifier: actions/attest in .github/workflows/release-evidence.yml and gh attestation verify --deny-self-hosted-runners
   architecturally_aligned:

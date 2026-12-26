@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-09-06
 
-This starter pack uses established public standards as reference points. It does **not** claim that following this pack alone makes a project compliant.
+This kit uses established public standards as reference points. It does **not** claim that following this pack alone makes a project compliant.
 
 ## NIST Secure Software Development Framework (SSDF)
 
@@ -104,7 +104,7 @@ For RAG/AI systems, pay particular attention to:
 ## A practical way to use these
 
 For a beginner project:
-1. Use this starter pack as workflow scaffolding.
+1. Use this kit as workflow scaffolding.
 2. Use OWASP Top 10 for awareness.
 3. Use ASVS requirements for concrete web-app verification.
 4. Use NIST SSDF for development-process coverage.

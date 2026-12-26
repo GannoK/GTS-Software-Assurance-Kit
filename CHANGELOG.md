@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.3.0 - 2026-12-26
+
+- Completed the uniform **Apache-2.0** migration in prose: `LICENSE_DECISION.md`, `README.md`, `OPEN_THIS_FIRST.md`, `PUBLIC_RELEASE_READINESS.md`, `CONTRIBUTING.md`, `SECURITY.md`, and `security/SECURITY_BOUNDARIES.md` no longer describe a retired "dual" scheme or name `Apache-2.0` as both halves of one; the license history of `v1.1`, `v1.2.0`, and `v1.2.1` is recorded accurately.
+- Repositioned the kit around its **PSI-Foundation / PSI-Architecture v0.1.1** grounding in `README.md` and `OPEN_THIS_FIRST.md`, mapping its profiles and control families to `gts.psi.blast_yield_classifier/v1.0`, `gts.psi.governed_harness_protocol/v1.0`, and `gts.psi.module_independence/v1.0`, alongside `ADR-SEC-0000`, `ADR-IP-0001`, `09_REFERENCE/05_STANDARDS_CROSSWALK.md`, and the sponsor link.
+- Moved lockstep metadata to `1.3.0` / `2026-12-26` (`VERSION.txt`, `PACK_METADATA.json`, `CITATION.cff`), added `RELEASE_NOTES_v1.3.0.md`, and updated the `PACK_METADATA.json` audience to name engineers and assurance practitioners while keeping the kit beginner-usable.
+- Replaced pasted GTS-AIRST tool names in `security/security_profile.yaml` and `security/SECURITY_BOUNDARIES.md` with the validators this repository actually ships, and corrected `primary_license_spdx` to a single `Apache-2.0`.
+- Updated schema titles (`schemas/assurance.schema.json`, `schemas/security-control-evidence.schema.json`) and the reference-audit `User-Agent` to the current product name.
+- Replaced "starter pack"/"starter kit" prose in the active guides with the product name (`GOVERNANCE.md`, `09_REFERENCE/02`, `09_REFERENCE/03`, `09_REFERENCE/05`, `10_CHATGPT_SETUP/00_READ_ME_FIRST.md`, `11_HANDBOOK/README.md`, `02_PROJECT_KNOWLEDGE_TEMPLATE/40_SECURITY.md`, `03_PROMPTS/06_SECURITY_REVIEW.txt`, `08_EXAMPLES/EXAMPLE_PROJECT_OVERVIEW.md`), and added `assurance profile`, `blast yield`, and `PSI-Foundation` to `09_REFERENCE/01_GLOSSARY.md`. Historical v1.1 artifacts keep their published titles.
+- Upgraded hash-locked `ruff` from `0.16.6` to `0.17.8` with the 18 verified PyPI wheel hashes, held `mypy==1.20.2`, and added a Dependabot `ignore` range of `>= 2.4.0, < 2.6.0` for `mypy`.
+- Regenerated the LF-normalized `MANIFEST_SHA256.txt`, and verified all 11 offline gates.
+
 ## v1.2.1 - 2026-12-22
 
 - Switched the entire repository to a uniform **Apache-2.0** open-source license (`LICENSE`, `REUSE.toml`, `NOTICE`, `PACK_METADATA.json`, `CITATION.cff`, and documentation; removed `LICENSES/CC-BY-4.0.txt`).

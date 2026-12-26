@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security corrections are applied to the current maintained release (`v1.2.0`) and the `main` branch. Older snapshots (`v1.1` and earlier) may not receive backports unless explicitly stated.
+Security corrections are applied to the current maintained release (`v1.3.0`) and the `main` branch. Older snapshots (`v1.2` and earlier) may not receive backports unless explicitly stated.
 
 ## Scope
 

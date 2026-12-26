@@ -2,9 +2,13 @@
 
 **API** — A defined way for software components to communicate.
 
+**Assurance profile** — The declared level of rigor applied to a project: STARTER, PRODUCTION, or HIGH ASSURANCE.
+
 **Authentication** — Proving who you are.
 
 **Authorization** — Deciding what an authenticated identity is allowed to do.
+
+**Blast yield** — How far one failure travels: the modules, users, or records a single fault can reach. PSI classifies it (`gts.psi.blast_yield_classifier/v1.0`), and the assurance profiles are scaled to it.
 
 **CI/CD** — Automated systems that test, build, and sometimes deploy software.
 
@@ -15,6 +19,8 @@
 **Dependency** — Third-party or external software your project uses.
 
 **Least privilege** — Giving a person/service/tool only the permissions it needs.
+
+**PSI-Foundation / PSI-Architecture** — The Guild Technology Solutions architecture framework (v0.1.1) whose contracts this kit implements: control identifiers (`SEC-BOUND-*`), blast-yield classes, and module-independence rules.
 
 **RAG (Retrieval-Augmented Generation)** — Giving an AI relevant external/project information at answer time through retrieval.
 

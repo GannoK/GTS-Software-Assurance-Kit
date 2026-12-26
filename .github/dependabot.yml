@@ -21,3 +21,9 @@ updates:
     labels:
       - dependencies
       - security
+    ignore:
+      # mypy is held at 1.20.2 so type-check output stays reproducible; skip the
+      # 2.4.0-2.6.0 line until the pin is deliberately re-reviewed.
+      - dependency-name: mypy
+        versions:
+          - ">= 2.4.0, < 2.6.0"

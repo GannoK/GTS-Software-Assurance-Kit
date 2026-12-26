@@ -2,7 +2,7 @@
 
 This crosswalk is an implementation aid, not a certification claim. A mapped document or control does not by itself prove conformance.
 
-| External baseline | Starter Kit coverage | Verification model |
+| External baseline | Kit coverage | Verification model |
 |---|---|---|
 | OpenSSF Best Practices | governance, security reporting, quality, change control, dependency/supply-chain guidance, release practices | `tools/openssf_readiness.py` plus manual review |
 | OpenSSF Scorecard | pinned dependencies, token permissions, security policy, code review expectations, dependency update tooling, SAST | scheduled Scorecard workflow |
