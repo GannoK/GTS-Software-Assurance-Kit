@@ -10,7 +10,7 @@ Choose one:
 
 Selected profile: [STARTER / PRODUCTION / HIGH ASSURANCE]
 
-See `05_SECURITY/PROFILES/` in the starter pack for the minimum control set.
+See `05_SECURITY/PROFILES/` in the GTS Software Assurance Kit for the minimum control set.
 
 
 ## Assets to protect

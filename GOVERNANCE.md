@@ -1,6 +1,6 @@
 # Governance
 
-This repository is a public secure-software engineering starter kit. Its security and assurance guidance should remain technically defensible, evidence-based, beginner-usable, and explicit about what automation can and cannot prove.
+This repository is the public **GTS Software Assurance Kit**, a secure-software engineering framework grounded in PSI-Foundation / PSI-Architecture v0.1.1. Its security and assurance guidance should remain technically defensible, evidence-based, beginner-usable, and explicit about what automation can and cannot prove.
 
 ## Decision model
 

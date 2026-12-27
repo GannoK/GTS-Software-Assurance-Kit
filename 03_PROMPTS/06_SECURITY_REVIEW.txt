@@ -2,7 +2,7 @@ Perform a security review of the current project.
 
 Use the project requirements, architecture, security profile, current state, and test state.
 
-Review against the principles in this starter pack and the relevant current standards reference.
+Review against the principles in the GTS Software Assurance Kit and the relevant current standards reference.
 
 At minimum examine:
 - authentication;

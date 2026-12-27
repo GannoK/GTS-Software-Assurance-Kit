@@ -1,8 +1,8 @@
-# OPEN THIS FIRST - GTS Software Assurance Kit v1.2.0
+# OPEN THIS FIRST - GTS Software Assurance Kit v1.3.0
 
 **No programming experience is required to begin.**
 
-This pack helps you use an AI assistant as a structured software-building partner without treating the AI as an unquestionable authority.
+This kit helps you use an AI assistant as a structured software-building partner without treating the AI as an unquestionable authority.
 
 ## The 10-minute path
 
@@ -23,7 +23,7 @@ Follow `10_CHATGPT_SETUP/00_READ_ME_FIRST.md`.
 
 ## If you want a printable tutorial
 
-Open `11_HANDBOOK/Secure_AI_Software_Starter_Handbook_v1.1.pdf`.
+Open `11_HANDBOOK/Secure_AI_Software_Starter_Handbook_v1.1.pdf`. The file name is the historical v1.1 title and is kept as published.
 
 ## The core rule
 
@@ -43,6 +43,22 @@ For consequential work, require:
 - PRODUCTION - real users, internet exposure, or meaningful real data.
 - HIGH ASSURANCE - high-impact systems where failure can cause severe harm.
 
+## Where this comes from
+
+This kit is the operational, beginner-usable layer of **PSI-Foundation / PSI-Architecture v0.1.1**, the architecture framework behind Guild Technology Solutions. The PSI side defines the contracts; this repository is one implementation that honours them on a real project.
+
+Where each piece is written down:
+
+| This kit | PSI contract it answers to |
+| --- | --- |
+| STARTER / PRODUCTION / HIGH ASSURANCE profiles | `gts.psi.blast_yield_classifier/v1.0` (SEC-BOUND-0010, `PSI-RES-OPS-0001`) |
+| Control families in `security/security_profile.yaml` | `gts.psi.governed_harness_protocol/v1.0` (SEC-BOUND-0001, SEC-BOUND-0002, SEC-BOUND-0005) |
+| License and dependency boundaries | `gts.psi.module_independence/v1.0` (`ADR-IP-0001`, SEC-BOUND-0001) |
+| Execution containment rules | `ADR-SEC-0000` |
+| External standards mapping | `09_REFERENCE/05_STANDARDS_CROSSWALK.md` |
+
+If the kit saves you time, you can support the work at <https://github.com/sponsors/GannoK>.
+
 ## Public distribution
 
-This package is released as part of the **GTS Software Assurance Kit** repository under dual open licensing (**Apache-2.0** for code, schemas, workflows, and JSON templates; **Apache-2.0** for documentation, guides, prompts, and handbooks; see `REUSE.toml`, `LICENSE`, `NOTICE`, `ATTRIBUTION.md`, and `PUBLIC_RELEASE_READINESS.md`).
+This package is released as part of the **GTS Software Assurance Kit** repository under a single open license, **Apache-2.0**, covering code, schemas, workflows, JSON templates, documentation, guides, prompts, and handbooks alike (see `REUSE.toml`, `LICENSE`, `LICENSE_DECISION.md`, `NOTICE`, `ATTRIBUTION.md`, and `PUBLIC_RELEASE_READINESS.md`).

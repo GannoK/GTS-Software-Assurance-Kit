@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://guildtechnologysolutions.com/schemas/secure-software-control-evidence.schema.json",
-  "title": "Secure Software Starter Kit Security Control Evidence Record",
+  "title": "GTS Software Assurance Kit Security Control Evidence Record",
   "type": "object",
   "required": [
     "control_id",

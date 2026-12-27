@@ -12,10 +12,9 @@ TOOLS = ROOT / "tools"
 if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
-import openssf_readiness
-
 import assurance_audit
 import build_release_evidence
+import openssf_readiness
 import verify_repository
 
 

@@ -1,9 +1,10 @@
 # GTS Software Assurance Kit
 
-A beginner-friendly framework for designing, building, testing, reviewing, and documenting secure software with AI assistance and modern engineering practices.
+A beginner-friendly framework for designing, building, testing, reviewing, and documenting secure software with AI assistance and modern engineering practices. It is the operational layer of **PSI-Foundation / PSI-Architecture v0.1.1**.
 
-**Current release:** GTS Software Assurance Kit v1.2.0
+**Current release:** GTS Software Assurance Kit v1.3.0 (2026-12-26)
 **Start here:** [`OPEN_THIS_FIRST.md`](OPEN_THIS_FIRST.md)
+**Support the work:** <https://github.com/sponsors/GannoK>
 
 This repository is intended for people who want the leverage of AI-assisted software development without treating an LLM as an unquestionable authority. No programming experience is required to begin.
 
@@ -41,7 +42,7 @@ Secure software comes from a process: understanding threats, defining trust boun
 
 **AI can help enormously with that process. But it cannot replace the process.**
 
-This starter kit exists to give both the human and the AI something better than "please make it secure": project knowledge, procedures, checklists, evidence requirements, security guidance, and explicit rules for deciding whether a result actually passed.
+This kit exists to give both the human and the AI something better than "please make it secure": project knowledge, procedures, checklists, evidence requirements, security guidance, and explicit rules for deciding whether a result actually passed.
 
 ## Standards and methodology foundations
 
@@ -72,6 +73,20 @@ The practical design rule is:
 That is why the kit emphasizes evidence, provenance, explicit requirements, threat modeling, proportional rigor, verification, traceability, rollback, and accountable human decision-making rather than asking an LLM to "make it secure."
 
 See [`09_REFERENCE/02_STANDARDS_REFERENCE.md`](09_REFERENCE/02_STANDARDS_REFERENCE.md) and [`09_REFERENCE/03_WHICH_STANDARD_DO_I_NEED.md`](09_REFERENCE/03_WHICH_STANDARD_DO_I_NEED.md) for the working standards map.
+
+## PSI-Foundation grounding
+
+The external standards above are the common ground the kit shares with the rest of the industry. The kit's own structure answers to a specific architecture: **PSI-Foundation / PSI-Architecture v0.1.1**. The PSI side states the contracts; this repository is one implementation of them that a beginner can actually run.
+
+| In this kit | PSI contract it answers to |
+| --- | --- |
+| STARTER / PRODUCTION / HIGH ASSURANCE profiles | `gts.psi.blast_yield_classifier/v1.0` — blast-yield classification (SEC-BOUND-0010, `PSI-RES-OPS-0001`) |
+| Control families and the fail-closed boundary in `security/security_profile.yaml` | `gts.psi.governed_harness_protocol/v1.0` — harness governance (SEC-BOUND-0001, SEC-BOUND-0002, SEC-BOUND-0005) |
+| License, dependency, and vendor boundaries | `gts.psi.module_independence/v1.0` — module-independence DAG (`ADR-IP-0001`, SEC-BOUND-0001) |
+| Execution containment and sandboxed verification | `ADR-SEC-0000` |
+| External standards mapping | [`09_REFERENCE/05_STANDARDS_CROSSWALK.md`](09_REFERENCE/05_STANDARDS_CROSSWALK.md) |
+
+The kit keeps the PSI control identifiers (`SEC-BOUND-*`) that its own profile enforces, so a finding here can be traced back to the framework clause that produced it rather than to an opinion.
 
 ## What is in the kit?
 
@@ -121,18 +136,17 @@ This project does **not** guarantee that software produced with it is secure, sa
 
 ## License and attribution
 
-This repository uses dual open licensing governed by [`REUSE.toml`](REUSE.toml), [`LICENSE`](LICENSE), and [`NOTICE`](NOTICE):
+This repository is released under a single open license, **Apache-2.0**, governed by [`REUSE.toml`](REUSE.toml), [`LICENSE`](LICENSE), and [`NOTICE`](NOTICE). Executable Python tools, test suites, JSON Schemas, JSON templates, CI workflows, repository config, prose guides, handbooks, prompts, checklists, and examples all carry the same terms.
 
-- **Apache-2.0** for executable Python tools, test suites, JSON Schemas, JSON templates, CI workflows, and repository config/metadata.
-- **Apache-2.0** for prose guides, handbooks, prompts, checklists, and examples.
+`v1.3.0` completes a consolidation begun in `v1.2.1`: earlier releases split the license between code and documentation, and that split is retired. [`LICENSE_DECISION.md`](LICENSE_DECISION.md) records exactly what each release was licensed under.
 
 You may copy, redistribute, adapt, and use the material commercially under those terms, and you retain 100% ownership of the software and records you build with this kit.
 
 Preferred attribution:
 
-> GTS Software Assurance Kit by Kyle Gannon (GannoK), licensed under Apache-2.0 (code/schemas) and Apache-2.0 (documentation).
+> GTS Software Assurance Kit by Kyle Gannon (GannoK), licensed under Apache-2.0.
 
-See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), [`ATTRIBUTION.md`](ATTRIBUTION.md), and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+See [`LICENSE`](LICENSE), [`LICENSE_DECISION.md`](LICENSE_DECISION.md), [`NOTICE`](NOTICE), [`ATTRIBUTION.md`](ATTRIBUTION.md), and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ## Contributing and security
 

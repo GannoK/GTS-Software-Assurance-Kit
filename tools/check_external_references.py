@@ -25,7 +25,7 @@ def iter_urls() -> dict[str, set[str]]:
 
 
 def check(url: str) -> tuple[str, str]:
-    headers = {"User-Agent": "Guild-Secure-Software-Starter-Kit-reference-audit/1.0"}
+    headers = {"User-Agent": "GTS-Software-Assurance-Kit-reference-audit/1.3"}
     request = urllib.request.Request(url, headers=headers, method="HEAD")
     try:
         with urllib.request.urlopen(request, timeout=TIMEOUT) as response:

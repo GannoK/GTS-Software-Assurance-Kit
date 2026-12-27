@@ -1,6 +1,6 @@
 # ChatGPT-specific setup
 
-This folder shows how to apply the vendor-neutral starter pack in ChatGPT.
+This folder shows how to apply the vendor-neutral GTS Software Assurance Kit in ChatGPT.
 
 Last reviewed: 2026-09-06
 

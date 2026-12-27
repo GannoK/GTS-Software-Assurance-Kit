@@ -17,7 +17,7 @@ This repository does not vendor third-party packages inside its release archives
 
 | Item | Owner | Version | License | Use in project | Isolation / Redistribution status |
 |---|---|---|---|---|---|
-| [ruff](https://github.com/astral-sh/ruff) | Astral Software Inc. and contributors | 0.16.6 | MIT | CI-only Python lint and format check | Out-of-process CLI; not vendored or bundled |
+| [ruff](https://github.com/astral-sh/ruff) | Astral Software Inc. and contributors | 0.17.8 | MIT | CI-only Python lint and format check | Out-of-process CLI; not vendored or bundled |
 | [mypy](https://github.com/python/mypy) | Jukka Lehtosalo and contributors | 1.20.2 | MIT | CI-only static type checking | Out-of-process CLI; not vendored or bundled |
 | [mypy_extensions](https://github.com/python/mypy_extensions) | Upstream contributors | 1.2.0 | MIT | Transitive CI dependency of `mypy` | Out-of-process CI tool; not vendored or bundled |
 | [librt](https://github.com/mypyc/librt) | Upstream contributors | 0.17.0 | MIT | Transitive CI dependency of `mypy` | Out-of-process CI tool; not vendored or bundled |
